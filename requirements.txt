@@ -1,0 +1,12 @@
+pandas
+matplotlib
+jupyter
+numpy
+sentence-transformers
+faiss-cpu
+spacy
+unidecode
+rank-bm25
+scikit-learn
+pyarrow
+python-dotenv
